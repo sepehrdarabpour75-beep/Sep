@@ -1,0 +1,6 @@
+{
+  "name": "Revit 2026 2D Architectural Drafting Studio",
+  "description": "Precision 2D architectural floor plan studio and Autodesk Revit 2026 pyRevit script & DXF generator for the 1082 × 471 cm Ground Floor residential layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
